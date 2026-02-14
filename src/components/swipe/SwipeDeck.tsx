@@ -14,7 +14,7 @@ export function SwipeDeck({ movies, onSwipe }: SwipeDeckProps) {
 
   if (movies.length === 0) {
     return (
-      <div className="flex items-center justify-center aspect-[2/3] rounded-2xl border-2 border-dashed border-zinc-800">
+      <div className="flex items-center justify-center h-full rounded-2xl border-2 border-dashed border-zinc-800">
         <div className="text-center space-y-2 p-6">
           <p className="text-zinc-400 text-lg">No more movies</p>
           <p className="text-zinc-500 text-sm">Check back later for more recommendations</p>
@@ -24,7 +24,7 @@ export function SwipeDeck({ movies, onSwipe }: SwipeDeckProps) {
   }
 
   return (
-    <div className="relative w-full aspect-[2/3]">
+    <div className="relative w-full h-full">
       <AnimatePresence>
         {visibleCards.map((movie, index) => (
           <SwipeCard

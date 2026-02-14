@@ -44,7 +44,7 @@ export function SwipeCard({ movie, onSwipe, isTop, index }: SwipeCardProps) {
 
   return (
     <motion.div
-      className="absolute w-full aspect-[2/3] cursor-grab active:cursor-grabbing"
+      className="absolute w-full h-full cursor-grab active:cursor-grabbing"
       style={{
         x: isTop ? x : 0,
         y: isTop ? y : yOffset,
