@@ -32,6 +32,15 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
+
+# PWA
+public/sw.js
+public/workbox-*.js
+public/sw.js.map
+
+# Playwright MCP
+.playwright-mcp/
 
 # vercel
 .vercel
